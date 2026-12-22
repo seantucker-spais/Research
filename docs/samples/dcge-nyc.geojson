@@ -1,0 +1,260 @@
+{
+  "type": "FeatureCollection",
+  "name": "DCGE_NYC_Dataset",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "EPSG:4326"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt1",
+        "name": "Columbia University Bookstore",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96419586585148,
+          40.80718091831601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt2",
+        "name": "Starbucks (Broadway)",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96493766724416,
+          40.80712473810747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt3",
+        "name": "Cafe East",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96404249456735,
+          40.80705800071853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt4",
+        "name": "Qahwah House Broadway",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96626320236584,
+          40.805297805167605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt5",
+        "name": "Cafe Amrita",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.9588201844514,
+          40.80115745408711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt6",
+        "name": "Starbucks (Frederick)",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.95445424051444,
+          40.80607148432725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt7",
+        "name": "City Coffee and Bar",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.96367287549,
+          40.79864814717923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt8",
+        "name": "Solid State Coffee",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.97972204471749,
+          40.77677771150142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Pt9",
+        "name": "Bluestone Lane Upper West Side",
+        "kind": "point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -73.97771168856998,
+          40.78375285112482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "Poly1",
+        "name": "Columbia University Campus (approx.)",
+        "kind": "polygon"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -73.9672,
+              40.8081
+            ],
+            [
+              -73.962,
+              40.8081
+            ],
+            [
+              -73.962,
+              40.8054
+            ],
+            [
+              -73.9672,
+              40.8054
+            ],
+            [
+              -73.9672,
+              40.8081
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "L1",
+        "name": "Broadway (approx.)",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -73.96074759627285,
+            40.81202853287116
+          ],
+          [
+            -73.96198834086721,
+            40.8103372877365
+          ],
+          [
+            -73.96384477742086,
+            40.807785449053895
+          ],
+          [
+            -73.96495257394791,
+            40.80625837921424
+          ],
+          [
+            -73.96635767066903,
+            40.804261977726206
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "L2",
+        "name": "Subway B/C line (approx.)",
+        "kind": "line"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -73.95535052416949,
+            40.80443754292615
+          ],
+          [
+            -73.95841544620232,
+            40.8008551032462
+          ],
+          [
+            -73.96160917757655,
+            40.796265587721415
+          ],
+          [
+            -73.964725273366,
+            40.791678801750024
+          ],
+          [
+            -73.96886578696916,
+            40.7859916449849
+          ],
+          [
+            -73.97215875843077,
+            40.78143525891128
+          ],
+          [
+            -73.97608065682624,
+            40.776282438945614
+          ],
+          [
+            -73.98147826096175,
+            40.76863394938325
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "updated": "2026-12-22",
+  "groups": [
+    {
+      "id": "ontology",
+      "name": "Applied Ontology",
+      "color": "#244c72",
+      "question": "How can knowledge retain meaning across systems?",
+      "summary": "Semantic alignment, identity, state and provenance as foundations for interoperable information.",
+      "projects": [
+        {
+          "name": "TST · Things in States Through Time",
+          "status": "Exploratory",
+          "summary": "A BFO-aligned pattern for coordinating things, states and time across domain models."
+        },
+        {
+          "name": "OASIS",
+          "status": "Public specification",
+          "summary": "A declarative substrate for observing semantic alignment between independently governed systems without write-back.",
+          "source": "https://github.com/seantucker-spais/OASIS/blob/21ebcc898810f2722373151a628bb174217f96cd/README.md"
+        },
+        {
+          "name": "Provenance",
+          "status": "Research direction",
+          "summary": "Distinguishing the provenance of information from the containers in which it is recorded."
+        }
+      ],
+      "related": "Provides semantic foundations for discovery, data access and map interpretation."
+    },
+    {
+      "id": "geospatial",
+      "name": "Geospatial Intelligence",
+      "color": "#32678d",
+      "question": "How can geography make relevant information discoverable?",
+      "summary": "Spatial embeddings, geographic reasoning and reproducibly accessible geodata.",
+      "projects": [
+        {
+          "name": "SPAIS · SIM · STEM · MOSES",
+          "status": "Public research",
+          "summary": "A family of models exploring modular spatial intelligence and transparent spatiotemporal embeddings.",
+          "source": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/README.md"
+        },
+        {
+          "name": "GeoGlades · NMI · GIN",
+          "status": "Research direction",
+          "summary": "Explores discovery, verification, meaning and organization of geographic data references."
+        },
+        {
+          "name": "DCG/E",
+          "status": "Public research",
+          "summary": "A proposed deterministic spatial grammar for proximity, containment and linear reasoning.",
+          "source": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/README.md"
+        },
+        {
+          "name": "OpenARVec",
+          "status": "Public specification",
+          "summary": "A portable specification for adaptive-resolution image embeddings.",
+          "source": "https://github.com/seantucker-spais/ARVec/blob/237b7fc81130d66103dcaeca263e3c2b07f690cb/SPECIFICATION.md"
+        }
+      ],
+      "related": "Supplies spatial context and data references for adaptive access and mapping."
+    },
+    {
+      "id": "adaptive",
+      "name": "Adaptive Computing",
+      "color": "#183e60",
+      "question": "How can systems acquire capabilities without making execution unpredictable?",
+      "summary": "Combining agent-assisted reasoning with repeatable, verified computational processes.",
+      "projects": [
+        {
+          "name": "pyBorg",
+          "status": "Public reference release v0.1",
+          "summary": "An external agent proposes generalized fixes for unfamiliar data-access conditions; deterministic tests verify the fixes. The public stub distinguishes synthetic replay from live access.",
+          "source": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/README.md"
+        },
+        {
+          "name": "ADA · Adaptive Data Access",
+          "status": "Exploratory",
+          "summary": "Investigates lightweight models for recognizing unfamiliar protocols, representations and access patterns."
+        }
+      ],
+      "related": "Turns unfamiliar access conditions into verified, reusable capabilities."
+    },
+    {
+      "id": "mapping",
+      "name": "Mapping & Applications",
+      "color": "#79543b",
+      "question": "How can research become practical tools people can use?",
+      "summary": "Interoperable map descriptions, portrayal and accessible demonstrations that connect research to use.",
+      "projects": [
+        {
+          "name": "MapLLM · MFL · GGS · MRF",
+          "status": "Research direction",
+          "summary": "Explores declarative map generation, shared portrayal rules and reference-based map execution."
+        },
+        {
+          "name": "AutoMap",
+          "status": "Research direction",
+          "summary": "Explores automated map assembly and independent viewer compatibility."
+        },
+        {
+          "name": "FRF",
+          "status": "Public reference implementation",
+          "summary": "An OGC API – Features implementation exploring durable resource identity and name drift.",
+          "source": "https://github.com/seantucker-spais/frf/blob/de87266c90b23a738ca0399dc81f94d6efcdcb3c/README.md"
+        },
+        {
+          "name": "GeoAIP",
+          "status": "Public prototype",
+          "summary": "A geospatial ingestion and querying API concept based on structured spatial records.",
+          "source": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md"
+        }
+      ],
+      "related": "Applies semantic, spatial and adaptive research to tangible interfaces and outputs."
+    }
+  ],
+  "artifacts": [
+    {
+      "id": "nyc-map",
+      "title": "NYC spatial reasoning example",
+      "type": "Map",
+      "group": "geospatial",
+      "summary": "Interactive preview of point, line and polygon features from the public DCG/E example. Approximate research fixture, not live geographic guidance.",
+      "url": "map.html",
+      "source": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/examples/nyc_dataset.geo.json"
+    },
+    {
+      "id": "nyc-data",
+      "title": "DCG/E NYC example dataset",
+      "type": "Data",
+      "group": "geospatial",
+      "summary": "Original GeoJSON fixture used for spatial reasoning examples.",
+      "url": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/examples/nyc_dataset.geo.json",
+      "source": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/examples/nyc_dataset.geo.json"
+    },
+    {
+      "id": "pyborg-cases",
+      "title": "pyBorg reproducibility cases",
+      "type": "Data",
+      "group": "adaptive",
+      "summary": "Machine-readable case definitions; offline fixtures are distinct from live access.",
+      "url": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/GeoGlades_Stub/cases.json",
+      "source": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/README.md"
+    },
+    {
+      "id": "pyborg-release",
+      "title": "pyBorg v0.1",
+      "type": "Code",
+      "group": "adaptive",
+      "summary": "Public reference release and instructions for reproducing the three access patterns.",
+      "url": "https://github.com/seantucker-spais/pyBorg/releases/tag/v0.1",
+      "source": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/EVIDENCE.md"
+    },
+    {
+      "id": "arvec-spec",
+      "title": "OpenARVec 1.0",
+      "type": "Specification",
+      "group": "geospatial",
+      "summary": "Adaptive-resolution embedding specification.",
+      "url": "https://github.com/seantucker-spais/ARVec/blob/237b7fc81130d66103dcaeca263e3c2b07f690cb/SPECIFICATION.md",
+      "source": "https://github.com/seantucker-spais/ARVec/blob/237b7fc81130d66103dcaeca263e3c2b07f690cb/README.md"
+    },
+    {
+      "id": "oasis",
+      "title": "OASIS v0.1",
+      "type": "Specification",
+      "group": "ontology",
+      "summary": "Semantic alignment substrate definition.",
+      "url": "https://github.com/seantucker-spais/OASIS/blob/21ebcc898810f2722373151a628bb174217f96cd/README.md",
+      "source": "https://github.com/seantucker-spais/OASIS/blob/21ebcc898810f2722373151a628bb174217f96cd/README.md"
+    },
+    {
+      "id": "frf-demo",
+      "title": "FRF rename survival example",
+      "type": "Code",
+      "group": "mapping",
+      "summary": "Reference demonstration of stable resource identity despite name changes.",
+      "url": "https://github.com/seantucker-spais/frf/blob/de87266c90b23a738ca0399dc81f94d6efcdcb3c/examples/rename_survives_demo.py",
+      "source": "https://github.com/seantucker-spais/frf/blob/de87266c90b23a738ca0399dc81f94d6efcdcb3c/README.md"
+    },
+    {
+      "id": "dcge-questions",
+      "title": "DCG/E seven questions",
+      "type": "Research example",
+      "group": "geospatial",
+      "summary": "Example spatial reasoning questions.",
+      "url": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/examples/DCGE_7_Questions.md",
+      "source": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/README.md"
+    },
+    {
+      "id": "geo-api",
+      "title": "GeoAIP API",
+      "type": "Code",
+      "group": "mapping",
+      "summary": "Public geospatial API prototype.",
+      "url": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md",
+      "source": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Statically Implied Models for Transparent and Interoperable Embeddings",
+      "type": "Research paper · repository copy",
+      "group": "geospatial",
+      "url": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/SIM%20-%20Statically%20Implied%20Models%20for%20Transparent%20and%20Interoperable%20Embeddings.pdf",
+      "source": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/README.md"
+    },
+    {
+      "title": "STEM — Stabilizing the Stochastic with the Static",
+      "type": "Research paper · repository copy",
+      "group": "geospatial",
+      "url": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/STEM%20-%20Stabilizing%20the%20Stochastic%20with%20the%20Static.pdf",
+      "source": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/README.md"
+    },
+    {
+      "title": "MOSES — Modularizing a Geospatial Mind",
+      "type": "Research paper · repository copy",
+      "group": "geospatial",
+      "url": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/MOSES%20-%20Modularizing%20a%20Geospatial%20Mind.pdf",
+      "source": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/README.md"
+    },
+    {
+      "title": "Stable Identifiers and Name Drift Signaling for REST APIs",
+      "type": "Practitioner technical brief · DOI listed by repository",
+      "group": "mapping",
+      "url": "https://doi.org/10.5281/zenodo.19980026",
+      "source": "https://github.com/seantucker-spais/frf/blob/de87266c90b23a738ca0399dc81f94d6efcdcb3c/README.md"
+    },
+    {
+      "title": "pyBorg — Agent-Mediated Deterministic Capability Acquisition",
+      "type": "Research report companion release · v0.1",
+      "group": "adaptive",
+      "url": "https://github.com/seantucker-spais/pyBorg/releases/tag/v0.1",
+      "source": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/README.md"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-22",
+      "title": "Research portfolio established",
+      "url": "https://github.com/seantucker-spais/Research"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "pyBorg v0.1 public reference release",
+      "url": "https://github.com/seantucker-spais/pyBorg/releases/tag/v0.1"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "FRF proposed JSONL snapshot profile documented",
+      "url": "https://github.com/seantucker-spais/frf/blob/de87266c90b23a738ca0399dc81f94d6efcdcb3c/README.md"
+    },
+    {
+      "date": "2026-03-06",
+      "title": "OASIS repository snapshot",
+      "url": "https://github.com/seantucker-spais/OASIS/blob/21ebcc898810f2722373151a628bb174217f96cd/README.md"
+    },
+    {
+      "date": "2025-11-08",
+      "title": "OpenARVec repository snapshot",
+      "url": "https://github.com/seantucker-spais/ARVec/blob/237b7fc81130d66103dcaeca263e3c2b07f690cb/SPECIFICATION.md"
+    },
+    {
+      "date": "2025-10-14",
+      "title": "DCG/E examples repository snapshot",
+      "url": "https://github.com/seantucker-spais/DCG-E/blob/1966047cb5258dbe9ca06116082efc53a4a4b86f/README.md"
+    },
+    {
+      "date": "2025-08-15",
+      "title": "SPAIS research collection repository snapshot",
+      "url": "https://github.com/seantucker-spais/SPAIS/blob/d3a020775a071c6384b0a2a232336906e5000233/README.md"
+    },
+    {
+      "date": "2024-08-24",
+      "title": "GeoAIP repository snapshot",
+      "url": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md"
+    }
+  ]
+}
