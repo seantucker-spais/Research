@@ -13,3 +13,6 @@ jobs:
         with:
           python-version: '3.11'
       - run: python tests/check.py
+      - run: pip install playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - run: python tests/browser.py
