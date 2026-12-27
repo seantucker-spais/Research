@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "groups": [
     {
       "id": "ontology",
@@ -57,6 +57,12 @@
           "status": "Public specification",
           "summary": "A portable specification for adaptive-resolution image embeddings.",
           "source": "https://github.com/seantucker-spais/ARVec/blob/237b7fc81130d66103dcaeca263e3c2b07f690cb/SPECIFICATION.md"
+        },
+        {
+          "name": "Accelerated GeoAI · Modular spatial computing",
+          "status": "Experimental evaluation · December 2026",
+          "summary": "Evaluates independently adoptable geospatial capabilities and composite spatial reasoning on NVIDIA GPUs. Matched CPU/GPU experiments demonstrate correctness across laptop and cloud environments, with workload-dependent computation speedups.",
+          "source": "accelerated-geoai.html"
         }
       ],
       "related": "Supplies spatial context and data references for adaptive access and mapping."
@@ -196,6 +202,15 @@
       "summary": "Public geospatial API prototype.",
       "url": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md",
       "source": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md"
+    },
+    {
+      "id": "accelerated-geoai-2026",
+      "title": "Accelerated GeoAI — CPU/GPU evaluation",
+      "type": "Research results",
+      "group": "geospatial",
+      "summary": "Verified aggregate results on RTX 4070 Laptop, RTX PRO 6000 and B300 GPUs: spatial querying, graph validation and composite reasoning, with comparison scope and limitations.",
+      "url": "accelerated-geoai.html",
+      "source": "accelerated-geoai.html#evidence"
     }
   ],
   "publications": [
@@ -236,6 +251,11 @@
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-27",
+      "title": "Accelerated GeoAI: matched CPU/GPU experiments",
+      "url": "accelerated-geoai.html"
+    },
     {
       "date": "2026-12-22",
       "title": "Research portfolio established",

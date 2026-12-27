@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Independent experimental evaluation of modular spatial intelligence on NVIDIA GPUs, with matched CPU references.">
+<title>Accelerated GeoAI | Sean Tucker Research</title><link rel="stylesheet" href="style.css">
+<style>
+.research-note{max-width:990px;padding-top:34px;padding-bottom:48px}
+.research-note h1{font:500 clamp(2rem,4vw,3.25rem)/1.14 Georgia,serif;letter-spacing:-.035em;margin:12px 0}
+.research-note h2{font-size:clamp(1.4rem,2.5vw,1.9rem);margin:0 0 16px}
+.research-note section{padding:28px 0!important}.research-note .lead{max-width:800px;margin:0 0 12px}
+.result-notice{background:#fff;border:1px solid var(--line);border-left:4px solid #32678d;border-radius:5px;padding:16px 18px;margin:18px 0;color:var(--ink)}
+.gpu-table{border-collapse:collapse;width:100%;background:white;font-size:.94rem}
+.gpu-table th,.gpu-table td{padding:12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left;overflow-wrap:anywhere}
+.gpu-table thead th{background:#e9eff4;font-weight:650}.gpu-table tbody th{font-weight:650}.result-metric{font-size:1.2rem;font-weight:700;color:#244c72}.gpu-table .note{display:block}
+.research-note ul{padding-left:21px;margin:10px 0}.research-note li{margin:0 0 7px}
+@media(max-width:600px){.research-note{padding-top:22px}.gpu-table,.gpu-table tbody,.gpu-table tr,.gpu-table th,.gpu-table td{display:block;width:100%}.gpu-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.gpu-table tbody tr{border:1px solid var(--line);border-radius:7px;margin:0 0 12px;padding:8px 12px;background:#fff}.gpu-table tbody th,.gpu-table td{border:0;padding:5px 0}.gpu-table td::before{content:attr(data-label);display:block;color:var(--muted);font-size:.79rem;font-weight:650}}
+</style></head><body>
+<header><div class="wrap nav"><a class="brand" href="./">Sean Tucker <span> / Research</span></a><nav aria-label="Main"><a href="./#research">Research</a><a href="./#artifacts">Artifacts</a></nav></div></header>
+<main class="wrap research-note" id="main">
+<p class="eyebrow">Experimental research · December 2026</p>
+<h1>Accelerated GeoAI: modular spatial computing</h1>
+<p class="lead">Can individually useful spatial capabilities compose into larger, deterministically evaluated spatial inquiries on commodity and data-center GPUs?</p>
+<p>From everyday mapping to advanced spatial AI: independently adoptable, interoperable spatial functions can address immediate workflow needs and accumulate into broader capabilities.</p>
+<div class="result-notice"><strong>Result:</strong> Correctness was maintained across matched CPU/GPU experiments. GPU acceleration was workload-dependent; the tested cloud workload benefited from native GPU computation, but asynchronous execution did not outperform serial GPU execution.</div>
+<section aria-labelledby="results-head"><h2 id="results-head">Measured results</h2>
+<table class="gpu-table"><thead><tr><th scope="col">Platform</th><th scope="col">Validation</th><th scope="col">Measured GPU / CPU speedup</th></tr></thead><tbody>
+<tr><th scope="row">RTX 4070 Laptop GPU<span class="note">Batched spatial-semantic queries</span></th><td data-label="Validation">960/960 matched trials across three spatial resolutions</td><td data-label="Measured GPU / CPU speedup"><span class="result-metric">6.8–8.6×</span><span class="note">Median wall time, compact 64-query batches</span></td></tr>
+<tr><th scope="row">RTX PRO 6000 Blackwell<span class="note">Matched cloud inquiry workload</span></th><td data-label="Validation">6,180/6,180 trials across CPU/GPU modes; 492/492 graph checks</td><td data-label="Measured GPU / CPU speedup"><span class="result-metric">5.09×</span><span class="note">Warm GPU computation versus best measured same-host CPU mode</span></td></tr>
+<tr><th scope="row">B300<span class="note">Matched cloud inquiry workload</span></th><td data-label="Validation">6,180/6,180 trials across CPU/GPU modes; 492/492 graph checks</td><td data-label="Measured GPU / CPU speedup"><span class="result-metric">4.85×</span><span class="note">Warm GPU computation versus best measured same-host CPU mode</span></td></tr>
+</tbody></table><p class="note">The laptop and cloud experiments used different protocols. Do not interpret their speedup factors as a direct hardware ranking.</p></section>
+<section id="evidence" aria-labelledby="scope-head"><h2 id="scope-head">Method and evidence</h2>
+<p><strong>Laptop evaluation.</strong> CPU and CUDA GPU computations were compared at three grid resolutions using several batch sizes. The 64-query batch results above compare median wall time for compact outputs against the matched CPU mode. Single-query GPU execution was slower in these tests.</p>
+<p><strong>Cloud evaluation.</strong> A fixed snapshot of 1,084,423 NYC building representative points and 496 transit-station source records was used for 1,000 distinct spatial inquiries plus 30 component cases. Native cuGeo, cuGraph and CUDA supported spatial selection, proximity, density, knowledge-graph checks and composite spatial reasoning. Six execution modes included serial, parallel and cached CPU references, and serial, asynchronous and host-boundary GPU variants.</p>
+<p>A separate CPU-only reference completed 3,090 matched trials. Locked workload and output digests agree across the two cloud environments and the CPU-only reference. Validation included record identities, row-aligned predicates and integer aggregates, rather than only aggregate counts.</p>
+<p><strong>Warm computation throughput:</strong> RTX PRO 6000, 231.8 inquiries/second; B300, 237.2 inquiries/second. These values use the sum of measured GPU computation times for the 1,000-inquiry workload; the factors above compare that sum against the fastest measured CPU mode on each host.</p>
+<p><strong>Data provenance.</strong> Public publisher datasets: <a href="https://data.cityofnewyork.us/d/u9wf-3gbt">NYC Open Data BUILDING_P</a> and <a href="https://data.ny.gov/d/39hk-dx4f">New York State MTA Subway Stations</a>. Snapshots retrieved December 2026; representative points are not footprint polygons, and station source records are not necessarily unique physical stations. No source records are redistributed here.</p>
+<p class="note">Evidence: independent research experiments conducted December 2026; locally retained trial records and validation receipts. Self-reported experimental results, not independently reproduced or peer-reviewed. Only aggregate findings are published here; implementation, raw artifacts and employer-specific information are not included.</p>
+</section><section aria-labelledby="interpret-head"><h2 id="interpret-head">Interpretation and limitations</h2>
+<ul><li>The result supports composable spatial functionality as an experimental product direction; it does not establish a new geospatial algorithm or production service.</li>
+<li>Warm computation timings exclude setup, knowledge discovery, planning, map delivery and other end-to-end overhead. Different cloud host CPUs prevent a controlled GPU hardware ranking.</li>
+<li>Asynchronous execution was not faster than serial GPU execution on either cloud platform. Profiling found overlapping kernel intervals on RTX PRO 6000, but none in the recorded B300 trace; separate streams alone do not establish concurrency.</li>
+<li>A deterministic tool contract was tested for LLM-capable access; no live LLM inference benchmark was performed. This is not a building rehabilitation recommendation or a footprint-area analysis.</li></ul><p>Related research: spatial intelligence, reference discovery, applied ontology and reproducible mapping.</p></section>
+<p><a href="./#artifacts">Return to research artifacts</a></p></main><footer><div class="wrap footer"><div><strong>Sean Tucker / Research</strong><p>Independent research. Aggregate experimental results.</p></div><div><a href="./">Research portfolio</a></div></div></footer></body></html>
