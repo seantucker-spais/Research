@@ -63,6 +63,12 @@
           "status": "Experimental evaluation · December 2026",
           "summary": "Evaluates independently adoptable geospatial capabilities and composite spatial reasoning on NVIDIA GPUs. Matched CPU/GPU experiments demonstrate correctness across laptop and cloud environments, with workload-dependent computation speedups.",
           "source": "accelerated-geoai.html"
+        },
+        {
+          "name": "GeoBots · Integrated System Benchmark (ISB001)",
+          "status": "Frozen experimental benchmark · December 2026",
+          "summary": "Ontology-governed modular spatial reasoning, GPU-resident analytics and reproducible map production. Core deterministic checks passed; human-intent interpretation remains the next research priority.",
+          "source": "geobots-isb001.html"
         }
       ],
       "related": "Supplies spatial context and data references for adaptive access and mapping."
@@ -211,6 +217,24 @@
       "summary": "Verified aggregate results on RTX 4070 Laptop, RTX PRO 6000 and B300 GPUs: spatial querying, graph validation and composite reasoning, with comparison scope and limitations.",
       "url": "accelerated-geoai.html",
       "source": "accelerated-geoai.html#evidence"
+    },
+    {
+      "id": "geobots-isb001-results",
+      "title": "GeoBots ISB001 — integrated spatial intelligence",
+      "type": "Research results",
+      "group": "geospatial",
+      "summary": "Frozen reference benchmark: 10/10 integrated core checks, 4/4 native NYC analytics parity, matched CPU/GPU timings, map generation and a 6/11 language-model intent baseline. Partial pass with explicit limitations.",
+      "url": "geobots-isb001.html",
+      "source": "geobots-isb001.html#evidence"
+    },
+    {
+      "id": "geobots-isb001-maps",
+      "title": "ISB001 NYC maps — generation, refinement and proximity",
+      "type": "Map",
+      "group": "mapping",
+      "summary": "Three static research maps from fixed public building-point and station-record snapshots; original and refined portrayals and a distinct proximity inquiry. Not navigational or accessibility guidance.",
+      "url": "geobots-isb001.html#maps",
+      "source": "geobots-isb001.html#evidence"
     }
   ],
   "publications": [
@@ -248,9 +272,21 @@
       "group": "adaptive",
       "url": "https://github.com/seantucker-spais/pyBorg/releases/tag/v0.1",
       "source": "https://github.com/seantucker-spais/pyBorg/blob/8fc1e4c1eab62f0685605a99fff88c9fc4138184/README.md"
+    },
+    {
+      "title": "GeoBots ISB001 — Integrated System Benchmark",
+      "type": "Research results · frozen experimental baseline",
+      "group": "geospatial",
+      "url": "geobots-isb001.html",
+      "source": "geobots-isb001.html#evidence"
     }
   ],
   "timeline": [
+    {
+      "date": "2026-12-27",
+      "title": "GeoBots ISB001 frozen — integrated spatial computation and human-intent baseline",
+      "url": "geobots-isb001.html"
+    },
     {
       "date": "2026-12-27",
       "title": "Accelerated GeoAI: matched CPU/GPU experiments",
@@ -298,3 +334,4 @@
     }
   ]
 }
+
