@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-30",
   "groups": [
     {
       "id": "ontology",
@@ -122,6 +122,12 @@
           "status": "Public prototype",
           "summary": "A geospatial ingestion and querying API concept based on structured spatial records.",
           "source": "https://github.com/seantucker-spais/GeoAIP/blob/fa5e576a10c1deb9ed30d307822d625a580c0549/README.md"
+        },
+        {
+          "name": "Medicaid access map · WA and CA",
+          "status": "Prototype · December 2026",
+          "summary": "A Streamlit prototype comparing provider locations with Washington and California Medicaid distance standards. Default data is synthetic; not for compliance use.",
+          "source": "https://github.com/seantucker-spais/Research/tree/main/medicaid_access"
         }
       ],
       "related": "Applies semantic, spatial and adaptive research to tangible interfaces and outputs."
@@ -334,4 +340,3 @@
     }
   ]
 }
-
